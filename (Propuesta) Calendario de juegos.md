@@ -3,7 +3,7 @@ para la NBA sería algo como:
 
 ![Google: NBA](http://i.stack.imgur.com/H69nr.png)
 
-_[google.com/#q=nba](google.com/#q=nba)_
+_Screenshot: Google NBA_
 
 La información en la fase inicial,  sería ingresada por los usuarios (tipo wiki) y debe presentarse de forma rápida y sencilla. La diferencia de muchos sitios (bwin.com viene a la mente) donde esta llena muchísimas otras cosas, demasiadas ligas, todos los deportes, banners, noticias, estádisticas, etc. etc. 
 
