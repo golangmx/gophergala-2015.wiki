@@ -12,4 +12,7 @@ La idea es que sea sencilla de entender y que permita después entrar a ver deta
 
 También puede incluir un sistem de quinielas donde la recompensa sean puntos para los participantes y cuando haya un bracket ( 8vos, 4tos, semi y final ) se pueda llenar en forma de bracket (picks y brackets )
 
+Equipo:
+--
+[Oscar Reyes](https://github.com/OscarRyz)
 
