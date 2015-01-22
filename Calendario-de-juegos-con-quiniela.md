@@ -14,5 +14,5 @@ También puede incluir un sistem de quinielas donde la recompensa sean puntos pa
 
 Equipo:
 --
-[Oscar Reyes](https://github.com/OscarRyz)
+[Oscar Reyes](https://github.com/OscarRyz), [Hiram J. Pérez] (https://github.com/worg)
 
